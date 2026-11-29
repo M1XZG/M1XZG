@@ -1,10 +1,10 @@
 {
-  "capturedAt": "2026-11-29T14:09:48.489Z",
+  "capturedAt": "2026-11-29T16:10:31.668Z",
   "source": "GitHub GraphQL contribution calendar and contributionsCollection; public REST repositories.",
   "scope": "Calendar totals follow GitHub profile visibility. Repository and commit-language/hourly aggregates exclude private repositories. No repository names or individual commits are stored.",
   "contributions": {
-    "total": 34750,
-    "reportedTotal": 35346,
+    "total": 34771,
+    "reportedTotal": 35367,
     "weeks": [
       {
         "date": "2025-11-30",
@@ -216,12 +216,12 @@
       },
       {
         "date": "2026-11-29",
-        "count": 57
+        "count": 78
       }
     ],
     "lifetime": {
-      "total": 53437,
-      "reportedTotal": 53437,
+      "total": 53458,
+      "reportedTotal": 53458,
       "years": [
         {
           "year": 2013,
@@ -290,11 +290,11 @@
         },
         {
           "year": 2026,
-          "count": 32145,
-          "reportedCount": 32145
+          "count": 32166,
+          "reportedCount": 32166
         }
       ],
-      "capturedAt": "2026-11-29T14:10:18.808Z"
+      "capturedAt": "2026-11-29T16:11:08.970Z"
     }
   },
   "repositories": [
@@ -307,15 +307,15 @@
       "count": 6
     },
     {
+      "name": "Go",
+      "count": 2
+    },
+    {
       "name": "HTML",
       "count": 2
     },
     {
       "name": "C++",
-      "count": 1
-    },
-    {
-      "name": "Go",
       "count": 1
     },
     {
@@ -355,7 +355,7 @@
     "languages": [
       {
         "name": "Python",
-        "count": 37524
+        "count": 37529
       },
       {
         "name": "Shell",
@@ -378,12 +378,12 @@
         "count": 41
       },
       {
-        "name": "TypeScript",
-        "count": 37
+        "name": "Go",
+        "count": 39
       },
       {
-        "name": "Go",
-        "count": 31
+        "name": "TypeScript",
+        "count": 37
       },
       {
         "name": "PowerShell",
@@ -413,8 +413,8 @@
     "maxRepositoriesPerYear": 100
   },
   "productiveTime": {
-    "since": "2026-08-31T14:09:48.489Z",
-    "until": "2026-11-29T14:09:48.489Z",
+    "since": "2026-08-31T16:10:31.668Z",
+    "until": "2026-11-29T16:10:31.668Z",
     "timeZone": "UTC",
     "maxRepositories": 50,
     "maxCommitsPerRepository": 50,
@@ -433,13 +433,13 @@
       15,
       19,
       11,
-      9,
-      4,
+      15,
+      10,
       9,
       7,
-      11,
-      13,
-      7,
+      8,
+      12,
+      6,
       12,
       11,
       12
