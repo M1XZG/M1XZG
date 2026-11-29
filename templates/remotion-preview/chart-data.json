@@ -1,15 +1,11 @@
 {
-  "capturedAt": "2026-11-28T22:08:31.168Z",
+  "capturedAt": "2026-11-29T00:28:04.328Z",
   "source": "GitHub GraphQL contribution calendar and contributionsCollection; public REST repositories.",
   "scope": "Calendar totals follow GitHub profile visibility. Repository and commit-language/hourly aggregates exclude private repositories. No repository names or individual commits are stored.",
   "contributions": {
-    "total": 35283,
-    "reportedTotal": 35283,
+    "total": 34693,
+    "reportedTotal": 35289,
     "weeks": [
-      {
-        "date": "2025-11-23",
-        "count": 596
-      },
       {
         "date": "2025-11-30",
         "count": 508
@@ -216,12 +212,16 @@
       },
       {
         "date": "2026-11-22",
-        "count": 533
+        "count": 539
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0
       }
     ],
     "lifetime": {
-      "total": 53374,
-      "reportedTotal": 53374,
+      "total": 53380,
+      "reportedTotal": 53380,
       "years": [
         {
           "year": 2013,
@@ -290,11 +290,11 @@
         },
         {
           "year": 2026,
-          "count": 32082,
-          "reportedCount": 32082
+          "count": 32088,
+          "reportedCount": 32088
         }
       ],
-      "capturedAt": "2026-11-28T22:09:07.387Z"
+      "capturedAt": "2026-11-29T00:28:34.573Z"
     }
   },
   "repositories": [
@@ -355,7 +355,7 @@
     "languages": [
       {
         "name": "Python",
-        "count": 37483
+        "count": 37488
       },
       {
         "name": "Shell",
@@ -413,16 +413,16 @@
     "maxRepositoriesPerYear": 100
   },
   "productiveTime": {
-    "since": "2026-08-30T22:08:31.168Z",
-    "until": "2026-11-28T22:08:31.168Z",
+    "since": "2026-08-31T00:28:04.328Z",
+    "until": "2026-11-29T00:28:04.328Z",
     "timeZone": "UTC",
     "maxRepositories": 50,
     "maxCommitsPerRepository": 50,
     "hours": [
-      7,
+      6,
       0,
-      4,
-      1,
+      0,
+      0,
       4,
       1,
       4,
@@ -441,8 +441,8 @@
       13,
       7,
       12,
-      7,
-      13
+      11,
+      12
     ]
   }
 }
