@@ -1,10 +1,10 @@
 {
-  "capturedAt": "2026-11-29T16:10:31.668Z",
+  "capturedAt": "2026-11-29T18:11:59.025Z",
   "source": "GitHub GraphQL contribution calendar and contributionsCollection; public REST repositories.",
   "scope": "Calendar totals follow GitHub profile visibility. Repository and commit-language/hourly aggregates exclude private repositories. No repository names or individual commits are stored.",
   "contributions": {
-    "total": 34771,
-    "reportedTotal": 35367,
+    "total": 34781,
+    "reportedTotal": 35377,
     "weeks": [
       {
         "date": "2025-11-30",
@@ -216,12 +216,12 @@
       },
       {
         "date": "2026-11-29",
-        "count": 78
+        "count": 88
       }
     ],
     "lifetime": {
-      "total": 53458,
-      "reportedTotal": 53458,
+      "total": 53468,
+      "reportedTotal": 53468,
       "years": [
         {
           "year": 2013,
@@ -290,11 +290,11 @@
         },
         {
           "year": 2026,
-          "count": 32166,
-          "reportedCount": 32166
+          "count": 32176,
+          "reportedCount": 32176
         }
       ],
-      "capturedAt": "2026-11-29T16:11:08.970Z"
+      "capturedAt": "2026-11-29T18:12:37.682Z"
     }
   },
   "repositories": [
@@ -355,7 +355,7 @@
     "languages": [
       {
         "name": "Python",
-        "count": 37529
+        "count": 37534
       },
       {
         "name": "Shell",
@@ -379,7 +379,7 @@
       },
       {
         "name": "Go",
-        "count": 39
+        "count": 41
       },
       {
         "name": "TypeScript",
@@ -413,8 +413,8 @@
     "maxRepositoriesPerYear": 100
   },
   "productiveTime": {
-    "since": "2026-08-31T16:10:31.668Z",
-    "until": "2026-11-29T16:10:31.668Z",
+    "since": "2026-08-31T18:11:59.025Z",
+    "until": "2026-11-29T18:11:59.025Z",
     "timeZone": "UTC",
     "maxRepositories": 50,
     "maxCommitsPerRepository": 50,
@@ -435,13 +435,13 @@
       11,
       15,
       10,
-      9,
-      7,
+      13,
+      10,
       8,
       12,
-      6,
-      12,
+      3,
       11,
+      10,
       12
     ]
   }
