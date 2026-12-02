@@ -1,10 +1,10 @@
 {
-  "capturedAt": "2026-12-02T18:19:08.052Z",
+  "capturedAt": "2026-12-02T20:14:10.079Z",
   "source": "GitHub GraphQL contribution calendar and contributionsCollection; public REST repositories.",
   "scope": "Calendar totals follow GitHub profile visibility. Repository and commit-language/hourly aggregates exclude private repositories. No repository names or individual commits are stored.",
   "contributions": {
-    "total": 35044,
-    "reportedTotal": 35044,
+    "total": 35050,
+    "reportedTotal": 35050,
     "weeks": [
       {
         "date": "2025-11-30",
@@ -216,12 +216,12 @@
       },
       {
         "date": "2026-11-29",
-        "count": 351
+        "count": 357
       }
     ],
     "lifetime": {
-      "total": 53731,
-      "reportedTotal": 53731,
+      "total": 53737,
+      "reportedTotal": 53737,
       "years": [
         {
           "year": 2013,
@@ -290,11 +290,11 @@
         },
         {
           "year": 2026,
-          "count": 32439,
-          "reportedCount": 32439
+          "count": 32445,
+          "reportedCount": 32445
         }
       ],
-      "capturedAt": "2026-12-02T18:19:57.342Z"
+      "capturedAt": "2026-12-02T20:14:51.094Z"
     }
   },
   "repositories": [
@@ -359,7 +359,7 @@
     "languages": [
       {
         "name": "Python",
-        "count": 37711
+        "count": 37716
       },
       {
         "name": "Shell",
@@ -417,8 +417,8 @@
     "maxRepositoriesPerYear": 100
   },
   "productiveTime": {
-    "since": "2026-09-03T18:19:08.052Z",
-    "until": "2026-12-02T18:19:08.052Z",
+    "since": "2026-09-03T20:14:10.079Z",
+    "until": "2026-12-02T20:14:10.079Z",
     "timeZone": "UTC",
     "maxRepositories": 50,
     "maxCommitsPerRepository": 50,
@@ -441,11 +441,11 @@
       10,
       13,
       10,
-      10,
-      23,
-      4,
+      14,
+      24,
+      3,
+      5,
       6,
-      9,
       10
     ]
   }
