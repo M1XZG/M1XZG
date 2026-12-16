@@ -144,7 +144,10 @@ const heading = '## 📊 Stats\n';
 const statsRange = (content) => {
   assert.equal(content.split(heading).length, 2, 'Expected exactly one Stats heading');
   const start = content.indexOf(heading);
-  const end = content.indexOf('\n---', start);
+  // The festive profile uses HTML dividers; evergreen backups use a Markdown rule.
+  const body = start + heading.length;
+  const marker = content.slice(body).search(/\n<!-- end profile stats -->(?=\n|$)/);
+  const end = marker < 0 ? content.indexOf('\n---', start) : body + marker;
   assert.ok(end > start, 'Missing end of Stats section');
   return {start, end};
 };

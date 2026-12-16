@@ -350,6 +350,8 @@ The [Remotion source](https://raw.githubusercontent.com/M1XZG/M1XZG/main/templat
   <img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/userstats.svg" alt="My GitHub Stats" />
 </p>
 
+<!-- end profile stats -->
+
 <p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 🌐🌍 WiGLE Stats

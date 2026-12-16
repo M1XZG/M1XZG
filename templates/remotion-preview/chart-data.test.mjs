@@ -130,14 +130,13 @@ test('preview image URLs change with render inputs, including layout-only edits'
   }
 });
 
-test('publication preserves placeholders and uses fresh hours without editing the live README', () => {
+const checkPublication = (livePath, templatePath) => {
   const root = new URL('../../', import.meta.url);
   const tmp = fileURLToPath(new URL('tmp/', root));
   mkdirSync(tmp, {recursive: true});
   const fixture = mkdtempSync(join(tmp, 'profile-publish-test-'));
   try {
     for (const path of [
-      'README.md', 'templates/README-template.md',
       'profile-summary-card-output/aura/3-stats.svg',
       ...['build-preview.mjs', 'chart-data.json', 'src/Root.jsx', 'src/Charts.jsx', 'chart-utils.mjs', 'package-lock.json']
         .map((path) => `templates/remotion-preview/${path}`),
@@ -146,8 +145,10 @@ test('publication preserves placeholders and uses fresh hours without editing th
       mkdirSync(dirname(target), {recursive: true});
       copyFileSync(new URL(path, root), target);
     }
-    const live = readFileSync(join(fixture, 'README.md'), 'utf8');
-    const template = readFileSync(join(fixture, 'templates/README-template.md'), 'utf8');
+    const live = readFileSync(new URL(livePath, root), 'utf8');
+    const template = readFileSync(new URL(templatePath, root), 'utf8');
+    writeFileSync(join(fixture, 'README.md'), live);
+    writeFileSync(join(fixture, 'templates/README-template.md'), template);
     const hoursPattern = /(?<=<!-- start myhoursHERE -->\s*As of <strong>[^<]+<\/strong> - )[\d,.]+/;
     assert.match(live, hoursPattern);
     const pending = live.replace(hoursPattern, '19,999.5');
@@ -158,7 +159,7 @@ test('publication preserves placeholders and uses fresh hours without editing th
     });
     publish();
     const result = readFileSync(join(fixture, 'templates/README-template.md'), 'utf8');
-    const outsideStats = (text) => text.replace(/## 📊 Stats\n[\s\S]*?(?=\n---)/, '');
+    const outsideStats = (text) => text.replace(/## 📊 Stats\n[\s\S]*?(?=\n(?:<!-- end profile stats -->(?=\n|$)|---))/, '');
     assert.equal(outsideStats(result), outsideStats(template));
     assert.equal(readFileSync(join(fixture, 'README.md'), 'utf8'), live);
     const generated = readFileSync(join(fixture, 'TMP-README-unified.md'), 'utf8');
@@ -174,4 +175,17 @@ test('publication preserves placeholders and uses fresh hours without editing th
   } finally {
     rmSync(fixture, {recursive: true});
   }
+};
+
+test('publication preserves placeholders and uses fresh hours without editing the live README', () => {
+  checkPublication('README.md', 'templates/README-template.md');
+});
+
+test('publication preserves the festive divider and every section after it', () => {
+  checkPublication('templates/README-christmas.md', 'templates/README-christmas.md');
+});
+
+test('publication still supports the evergreen backups without the end marker', () => {
+  checkPublication('templates/README-live-pre-christmas-2026.md',
+    'templates/README-template-pre-christmas-2026.md');
 });
