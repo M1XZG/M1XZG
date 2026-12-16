@@ -13,7 +13,7 @@ Put the kettle on and make yourself at home. If you like Raspberry Pis, shell sc
 
 **On the workbench:** The [UK Power Grid Super Monitor](https://github.com/M1XZG/uk-power-grid-super-monitor) is a dashboard you can open from an HTML file. If you've ever wondered what's powering the Christmas lights, start there.
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 👀 At a Glance
 
@@ -29,7 +29,7 @@ Put the kettle on and make yourself at home. If you like Raspberry Pis, shell sc
   </p>
 </div>
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 📑 Table of Contents
 
@@ -46,7 +46,7 @@ Put the kettle on and make yourself at home. If you like Raspberry Pis, shell sc
 - [🌐🌍 WiGLE Stats](#-wigle-stats)
 - [📡 Broadband Monitor](#-broadband-monitor)
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 🧑‍💻 About Me
 
@@ -67,7 +67,7 @@ Thanks for stopping by! You can find me on various [social media platforms](http
 
 > 💡 *Psst! If you don't know what icons are available, check out this [emoji cheat sheet](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md). If you want some of the nifty badges below, check out [shields.io](https://shields.io/).*
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 🌐 Socials
 
@@ -79,7 +79,7 @@ Thanks for stopping by! You can find me on various [social media platforms](http
   <a href="https://www.instagram.com/wildwanderer_vr/"><img src="https://img.shields.io/badge/Instagram-Follow_Me-216047?style=for-the-badge&logo=instagram" /></a>
 </p>
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 🥽 My VRChat Info
 
@@ -201,7 +201,7 @@ As of <strong>2026-12-16 @ 08:14 UTC</strong> - 1,497.6 <sup>AFK lifetime hrs</s
 
 </details>
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 🚦 Workflow Status
 
@@ -233,7 +233,7 @@ As of <strong>2026-12-16 @ 08:14 UTC</strong> - 1,497.6 <sup>AFK lifetime hrs</s
 
 <p align="center"><sub>Status badges update independently of this README. Open a workflow for its latest runs.</sub></p>
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 📊 Stats
 
@@ -349,7 +349,7 @@ The [Remotion source](https://raw.githubusercontent.com/M1XZG/M1XZG/main/templat
   <img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/userstats.svg" alt="My GitHub Stats" />
 </p>
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 🌐🌍 WiGLE Stats
 
@@ -361,7 +361,7 @@ The [Remotion source](https://raw.githubusercontent.com/M1XZG/M1XZG/main/templat
   </a>
 </p>
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 📡 Broadband Monitor
 
@@ -371,7 +371,7 @@ The [Remotion source](https://raw.githubusercontent.com/M1XZG/M1XZG/main/templat
   </a>
 </p>
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=rubik+one&size=30&pause=1000&color=9F04F7&background=B3B3B300&center=true&vCenter=true&width=435&lines=Thanks+for+visiting;Happy+Hacking" alt="Typing SVG" /></a>
