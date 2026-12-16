@@ -191,6 +191,12 @@ def section(old, cards, captured, kind, publish=False, asset_base="./sections-pr
     )
 
 
+def split_at_section(content, heading):
+    before, after = content.split("\n\n" + heading, 1)
+    body, divider = before.rsplit("\n\n", 1)
+    return body, "\n\n" + divider + "\n\n", after
+
+
 def build(snapshot, publish=False):
     output = TEMPLATES.parent / "assets/profile-sections" if publish else HERE
     asset_base = (
@@ -234,16 +240,16 @@ def build(snapshot, publish=False):
         workflow_heading = "## 🚦 Workflow Status\n\n"
         stats_heading = "## 📊 Stats"
         prefix, remainder = content.split(world_heading, 1)
-        old_worlds, remainder = remainder.split("\n\n---\n\n" + workflow_heading, 1)
-        old_workflows, suffix = remainder.split("\n\n---\n\n" + stats_heading, 1)
+        old_worlds, workflow_divider, remainder = split_at_section(remainder, workflow_heading)
+        old_workflows, stats_divider, suffix = split_at_section(remainder, stats_heading)
         path.write_text(
             prefix + world_heading
             + section(old_worlds, worlds, snapshot["capturedAt"], "World data", publish, asset_base)
-            + "\n\n---\n\n" + workflow_heading
+            + workflow_divider + workflow_heading
             + (workflows if publish else section(
                 old_workflows, workflows, snapshot["capturedAt"], "Workflow", publish, asset_base
             ))
-            + "\n\n---\n\n" + stats_heading + suffix
+            + stats_divider + stats_heading + suffix
         )
 
 

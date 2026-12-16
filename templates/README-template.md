@@ -1,34 +1,35 @@
-<p align="center">
-  <img src="/assets/github-header-banner-neon.svg" alt="Profile Banner" width="100%" />
-</p>
-
-<p align="center"><sub>Banner generated with <a href="https://leviarista.github.io/github-profile-header-generator/">GitHub Profile Header Generator</a>.</sub></p>
-
-<h1 align="center">Hey, thanks for sliding into my profile 👋</h1>
+# 🎄 Merry Christmas from M1XZG
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Coffee-Lover-brown?style=for-the-badge&logo=buymeacoffee&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash/Zsh-Scripter-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Raspberry%20Pi-Enthusiast-C51A4A?style=for-the-badge&logo=raspberry-pi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="/assets/christmas-tree.svg" alt="A Christmas tree with twinkling lights, a gold star and wrapped presents in the snow." width="640" height="340" />
 </p>
 
----
+Put the kettle on and make yourself at home. If you like Raspberry Pis, shell scripts or wandering around VRChat worlds, you're in the right place.
+
+![Coffee lover](https://img.shields.io/badge/Coffee-Lover-8c242d?style=for-the-badge&logo=buymeacoffee&logoColor=white)
+![Bash and Zsh scripter](https://img.shields.io/badge/Bash%20%2F%20Zsh-Scripter-216047?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Raspberry Pi enthusiast](https://img.shields.io/badge/Raspberry%20Pi-Enthusiast-8c242d?style=for-the-badge&logo=raspberry-pi&logoColor=white)
+![Docker containers](https://img.shields.io/badge/Docker-Containers-216047?style=for-the-badge&logo=docker&logoColor=white)
+
+**On the workbench:** The [UK Power Grid Super Monitor](https://github.com/M1XZG/uk-power-grid-super-monitor) is a dashboard you can open from an HTML file. If you've ever wondered what's powering the Christmas lights, start there.
+
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 👀 At a Glance
 
 <div align="center">
   <p>
-    <img src="https://komarev.com/ghpvc/?username=M1XZG&base=500&style=for-the-badge&color=ae4aff&label=Profile+Views" alt="Profile views" />
-    <img src="https://img.shields.io/badge/Based_in-UK-ae4aff?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in the UK" />
-    <img src="https://img.shields.io/badge/Tinkering_with-Pi_%26_Docker-ae4aff?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Tinkering with Raspberry Pi and Docker" />
+    <img src="https://komarev.com/ghpvc/?username=M1XZG&base=500&style=for-the-badge&color=216047&label=Profile+Views" alt="Profile views" />
+    <img src="https://img.shields.io/badge/Based_in-UK-216047?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in the UK" />
+    <img src="https://img.shields.io/badge/Tinkering_with-Pi_%26_Docker-216047?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Tinkering with Raspberry Pi and Docker" />
+<!-- vrchat-badge-colour: 216047 -->
 <!-- start vrchatBadgeHERE -->
 <!-- end vrchatBadgeHERE -->
-    <a href="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/gpg-public-key.asc" title="GPG fingerprint: BCEE 7ED1 0C7C 1A61 4D12 9B4E 07EF 0BCB 3732 4D4D"><img src="https://img.shields.io/badge/GPG-07EF0BCB37324D4D-ae4aff?style=for-the-badge&logo=gnuprivacyguard&logoColor=white" alt="Download my public GPG key" /></a>
+    <a href="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/gpg-public-key.asc" title="GPG fingerprint: BCEE 7ED1 0C7C 1A61 4D12 9B4E 07EF 0BCB 3732 4D4D"><img src="https://img.shields.io/badge/GPG-07EF0BCB37324D4D-8c242d?style=for-the-badge&logo=gnuprivacyguard&logoColor=white" alt="Download my public GPG key" /></a>
   </p>
 </div>
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 📑 Table of Contents
 
@@ -45,7 +46,7 @@
 - [🌐🌍 WiGLE Stats](#-wigle-stats)
 - [📡 Broadband Monitor](#-broadband-monitor)
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 🧑‍💻 About Me
 
@@ -66,19 +67,19 @@ Thanks for stopping by! You can find me on various [social media platforms](http
 
 > 💡 *Psst! If you don't know what icons are available, check out this [emoji cheat sheet](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md). If you want some of the nifty badges below, check out [shields.io](https://shields.io/).*
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 🌐 Socials
 
 <p align="center">
-  <a href="https://wildwanderer-vr.com"><img src="https://img.shields.io/badge/My_Socials-Check_Me_Out-ae4aff?style=for-the-badge&logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTUwcHgiIGhlaWdodD0iMTUwcHgiIHZpZXdCb3g9IjAgMCAyOTIgMjkyIiB2ZXJzaW9uPSIxLjEiPgo8ZGVmcz4KPGNsaXBQYXRoIGlkPSJjbGlwMSI+CiAgPHBhdGggZD0iTSAwIDE4Ny4xMzY3MTkgTCAyOTIgMTg3LjEzNjcxOSBMIDI5MiAyOTIgTCAwIDI5MiBaIE0gMCAxODcuMTM2NzE5ICIvPgo8L2NsaXBQYXRoPgo8Y2xpcFBhdGggaWQ9ImNsaXAyIj4KICA8cGF0aCBkPSJNIDAgMCBMIDI5MiAwIEwgMjkyIDE1MS43OTI5NjkgTCAwIDE1MS43OTI5NjkgWiBNIDAgMCAiLz4KPC9jbGlwUGF0aD4KPGNsaXBQYXRoIGlkPSJjbGlwMyI+CiAgPHBhdGggZD0iTSAxNzYuMDY2NDA2IDEyOS43NzczNDQgTCAyOTIgMTI5Ljc3NzM0NCBMIDI5MiAxOTIuNjQwNjI1IEwgMTc2LjA2NjQwNiAxOTIuNjQwNjI1IFogTSAxNzYuMDY2NDA2IDEyOS43NzczNDQgIi8+CjwvY2xpcFBhdGg+CjwvZGVmcz4KPGcgaWQ9InN1cmZhY2UxIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAxKSIgY2xpcC1ydWxlPSJub256ZXJvIj4KPHBhdGggc3R5bGU9IiBzdHJva2U6bm9uZTtmaWxsLXJ1bGU6ZXZlbm9kZDtmaWxsOnJnYigxMDAlLDEwMCUsMTAwJSk7ZmlsbC1vcGFjaXR5OjE7IiBkPSJNIDI5Mi4wMDM5MDYgMzguNTc0MjE5IEwgMjkyLjAwMzkwNiAyNTMuNDI1NzgxIEMgMjkyLjAwMzkwNiAyNzQuNzMwNDY5IDI3NC43MzQzNzUgMjkyIDI1My40Mjk2ODggMjkyIEwgLTY1NS44Nzg5MDYgMjkyIEMgLTY1OS4xNTYyNSAyOTIgLTY2Mi4yOTY4NzUgMjkwLjY5OTIxOSAtNjY0LjYxMzI4MSAyODguMzgyODEyIEMgLTY2Ni45Mjk2ODggMjg2LjA2MjUgLTY2OC4yMzA0NjkgMjgyLjkyNTc4MSAtNjY4LjIzMDQ2OSAyNzkuNjQ4NDM4IEwgLTY2OC4yMzA0NjkgMTIuMzUxNTYyIEMgLTY2OC4yMzA0NjkgOS4wNzQyMTkgLTY2Ni45Mjk2ODggNS45MzM1OTQgLTY2NC42MTMyODEgMy42MTcxODggQyAtNjYyLjI5Njg3NSAxLjMwMDc4MSAtNjU5LjE1NjI1IDAgLTY1NS44Nzg5MDYgMCBMIDI1My40Mjk2ODggMCBDIDI3NC43MzQzNzUgMCAyOTIuMDAzOTA2IDE3LjI2OTUzMSAyOTIuMDAzOTA2IDM4LjU3NDIxOSBaIE0gLTYwMC45MDYyNSAyMjQuNjc1NzgxIEwgMjI0LjY3NTc4MSAyMjQuNjc1NzgxIEwgMjI0LjY3NTc4MSA2Ny4zMjAzMTIgTCAtNjAwLjkwNjI1IDY3LjMyMDMxMiBaIE0gLTYwMC45MDYyNSAyMjQuNjc1NzgxICIvPgo8L2c+CjwvZz4KPC9zdmc+Cg==" alt="My Socials" /></a>
-  <a href="https://www.linkedin.com/in/robpmckenzie/"><img src="https://img.shields.io/badge/LinkedIn-Connect-ae4aff?style=for-the-badge&logo=linkedin" /></a>
-  <a href="https://discordapp.com/users/wildwanderer_vr"><img src="https://img.shields.io/badge/Discord-Chat-ae4aff?style=for-the-badge&logo=discord" /></a>
-  <a href="https://vrchat.com/home/user/usr_6cd0b3d0-d998-4bfb-9af5-57fdb782c1de"><img src="https://img.shields.io/badge/VRchat-Friend_me-ae4aff?style=for-the-badge&logo=vrchat" /></a>
-  <a href="https://www.instagram.com/wildwanderer_vr/"><img src="https://img.shields.io/badge/Instagram-Follow_Me-ae4aff?style=for-the-badge&logo=instagram" /></a>
+  <a href="https://wildwanderer-vr.com"><img src="https://img.shields.io/badge/My_Socials-Check_Me_Out-216047?style=for-the-badge&logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTUwcHgiIGhlaWdodD0iMTUwcHgiIHZpZXdCb3g9IjAgMCAyOTIgMjkyIiB2ZXJzaW9uPSIxLjEiPgo8ZGVmcz4KPGNsaXBQYXRoIGlkPSJjbGlwMSI+CiAgPHBhdGggZD0iTSAwIDE4Ny4xMzY3MTkgTCAyOTIgMTg3LjEzNjcxOSBMIDI5MiAyOTIgTCAwIDI5MiBaIE0gMCAxODcuMTM2NzE5ICIvPgo8L2NsaXBQYXRoPgo8Y2xpcFBhdGggaWQ9ImNsaXAyIj4KICA8cGF0aCBkPSJNIDAgMCBMIDI5MiAwIEwgMjkyIDE1MS43OTI5NjkgTCAwIDE1MS43OTI5NjkgWiBNIDAgMCAiLz4KPC9jbGlwUGF0aD4KPGNsaXBQYXRoIGlkPSJjbGlwMyI+CiAgPHBhdGggZD0iTSAxNzYuMDY2NDA2IDEyOS43NzczNDQgTCAyOTIgMTI5Ljc3NzM0NCBMIDI5MiAxOTIuNjQwNjI1IEwgMTc2LjA2NjQwNiAxOTIuNjQwNjI1IFogTSAxNzYuMDY2NDA2IDEyOS43NzczNDQgIi8+CjwvY2xpcFBhdGg+CjwvZGVmcz4KPGcgaWQ9InN1cmZhY2UxIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAxKSIgY2xpcC1ydWxlPSJub256ZXJvIj4KPHBhdGggc3R5bGU9IiBzdHJva2U6bm9uZTtmaWxsLXJ1bGU6ZXZlbm9kZDtmaWxsOnJnYigxMDAlLDEwMCUsMTAwJSk7ZmlsbC1vcGFjaXR5OjE7IiBkPSJNIDI5Mi4wMDM5MDYgMzguNTc0MjE5IEwgMjkyLjAwMzkwNiAyNTMuNDI1NzgxIEMgMjkyLjAwMzkwNiAyNzQuNzMwNDY5IDI3NC43MzQzNzUgMjkyIDI1My40Mjk2ODggMjkyIEwgLTY1NS44Nzg5MDYgMjkyIEMgLTY1OS4xNTYyNSAyOTIgLTY2Mi4yOTY4NzUgMjkwLjY5OTIxOSAtNjY0LjYxMzI4MSAyODguMzgyODEyIEMgLTY2Ni45Mjk2ODggMjg2LjA2MjUgLTY2OC4yMzA0NjkgMjgyLjkyNTc4MSAtNjY4LjIzMDQ2OSAyNzkuNjQ4NDM4IEwgLTY2OC4yMzA0NjkgMTIuMzUxNTYyIEMgLTY2OC4yMzA0NjkgOS4wNzQyMTkgLTY2Ni45Mjk2ODggNS45MzM1OTQgLTY2NC42MTMyODEgMy42MTcxODggQyAtNjYyLjI5Njg3NSAxLjMwMDc4MSAtNjU5LjE1NjI1IDAgLTY1NS44Nzg5MDYgMCBMIDI1My40Mjk2ODggMCBDIDI3NC43MzQzNzUgMCAyOTIuMDAzOTA2IDE3LjI2OTUzMSAyOTIuMDAzOTA2IDM4LjU3NDIxOSBaIE0gLTYwMC45MDYyNSAyMjQuNjc1NzgxIEwgMjI0LjY3NTc4MSAyMjQuNjc1NzgxIEwgMjI0LjY3NTc4MSA2Ny4zMjAzMTIgTCAtNjAwLjkwNjI1IDY3LjMyMDMxMiBaIE0gLTYwMC45MDYyNSAyMjQuNjc1NzgxICIvPgo8L2c+CjwvZz4KPC9zdmc+Cg==" alt="My Socials" /></a>
+  <a href="https://www.linkedin.com/in/robpmckenzie/"><img src="https://img.shields.io/badge/LinkedIn-Connect-216047?style=for-the-badge&logo=linkedin" /></a>
+  <a href="https://discordapp.com/users/wildwanderer_vr"><img src="https://img.shields.io/badge/Discord-Chat-216047?style=for-the-badge&logo=discord" /></a>
+  <a href="https://vrchat.com/home/user/usr_6cd0b3d0-d998-4bfb-9af5-57fdb782c1de"><img src="https://img.shields.io/badge/VRchat-Friend_me-216047?style=for-the-badge&logo=vrchat" /></a>
+  <a href="https://www.instagram.com/wildwanderer_vr/"><img src="https://img.shields.io/badge/Instagram-Follow_Me-216047?style=for-the-badge&logo=instagram" /></a>
 </p>
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 🥽 My VRChat Info
 
@@ -198,7 +199,7 @@ Thanks for stopping by! You can find me on various [social media platforms](http
 
 </details>
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 🚦 Workflow Status
 
@@ -230,7 +231,7 @@ Thanks for stopping by! You can find me on various [social media platforms](http
 
 <p align="center"><sub>Status badges update independently of this README. Open a workflow for its latest runs.</sub></p>
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 📊 Stats
 
@@ -346,7 +347,7 @@ The [Remotion source](https://raw.githubusercontent.com/M1XZG/M1XZG/main/templat
   <img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/userstats.svg" alt="My GitHub Stats" />
 </p>
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 🌐🌍 WiGLE Stats
 
@@ -358,7 +359,7 @@ The [Remotion source](https://raw.githubusercontent.com/M1XZG/M1XZG/main/templat
   </a>
 </p>
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 ## 📡 Broadband Monitor
 
@@ -368,7 +369,7 @@ The [Remotion source](https://raw.githubusercontent.com/M1XZG/M1XZG/main/templat
   </a>
 </p>
 
----
+<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" width="720" height="40" /></picture></p>
 
 <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=rubik+one&size=30&pause=1000&color=9F04F7&background=B3B3B300&center=true&vCenter=true&width=435&lines=Thanks+for+visiting;Happy+Hacking" alt="Typing SVG" /></a>
