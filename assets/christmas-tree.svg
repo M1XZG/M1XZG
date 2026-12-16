@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" role="img" aria-labelledby="title">
+  <title id="title">Christmas tree with twinkling lights and wrapped presents</title>
+  <defs>
+    <radialGradient id="sky">
+      <stop stop-color="#214637"/>
+      <stop offset="1" stop-color="#101e2b"/>
+    </radialGradient>
+    <linearGradient id="pine" x2="1" y2="1">
+      <stop stop-color="#4f9970"/>
+      <stop offset=".52" stop-color="#225c42"/>
+      <stop offset="1" stop-color="#12372e"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffe4a0" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffe4a0" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="640" height="340" rx="22"/></clipPath>
+    <g id="light">
+      <circle r="12" fill="url(#glow)"/>
+      <circle r="3" fill="#fff1bc"/>
+    </g>
+    <g id="parcel">
+      <rect x="3" y="13" width="57" height="34" rx="3" fill="currentColor"/>
+      <path d="M3 17h57v5H3z" fill="#000" opacity=".16"/>
+      <rect y="8" width="63" height="12" rx="3" fill="currentColor"/>
+      <path d="M27 8h9v39h-9z" fill="#f3cb83"/>
+      <path d="M31.5 9C10 9 16-6 24 0q5 3 7.5 9C53 9 47-6 39 0q-5 3-7.5 9Z" fill="none" stroke="#f3cb83" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+    <style>
+      @keyframes twinkle { 0%, 100% { opacity: .7; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: no-preference) {
+        .lights-a { animation: twinkle 2s ease-in-out 2; }
+        .lights-b { animation: twinkle 2s .5s ease-in-out 2; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="640" height="340" fill="url(#sky)"/>
+    <path d="M0 271q103-36 204-9t199-6 237 4v80H0z" fill="#263e47"/>
+    <path d="M0 290q117-44 236-9t209-5 195 7v57H0z" fill="#41606a"/>
+    <path d="M0 312q92-36 219-6t215-1 206 4v31H0z" fill="#58757c"/>
+    <g fill="#e1f4ef" opacity=".6">
+      <circle cx="60" cy="50" r="2"/><circle cx="98" cy="112" r="2.4"/><circle cx="144" cy="42" r="1.5"/>
+      <circle cx="191" cy="143" r="2"/><circle cx="223" cy="69" r="2"/><circle cx="272" cy="30" r="1.4"/>
+      <circle cx="364" cy="28" r="2"/><circle cx="402" cy="81" r="1.7"/><circle cx="441" cy="157" r="2.4"/>
+      <circle cx="480" cy="46" r="1.6"/><circle cx="540" cy="117" r="2.3"/><circle cx="581" cy="71" r="2"/>
+      <circle cx="65" cy="189" r="1.5"/><circle cx="139" cy="213" r="2.5"/><circle cx="506" cy="207" r="2"/>
+      <circle cx="603" cy="210" r="1.7"/><circle cx="40" cy="240" r="1.5"/><circle cx="565" cy="247" r="1.7"/>
+    </g>
+    <ellipse cx="320" cy="302" rx="160" ry="15" fill="#142a31" opacity=".45"/>
+    <rect x="308" y="237" width="24" height="54" rx="4" fill="#644239"/>
+    <g fill="url(#pine)" stroke="#12372e" stroke-width="2" stroke-linejoin="round">
+      <path d="M320 137q-32 58-103 119 35-2 57 9 24-5 46 2 22-7 46-2 22-11 57-9-71-61-103-119Z"/>
+      <path d="M320 96q-24 53-82 109 26-4 47 7 20-5 35 1 15-6 35-1 21-11 47-7-58-56-82-109Z"/>
+      <path d="M320 59q-18 50-60 92 19-4 35 5 15-5 25 0 10-5 25 0 16-9 35-5-42-42-60-92Z"/>
+    </g>
+    <path d="M291 117q29 21 55 13M268 170q53 31 101 14M243 224q75 38 151 13" fill="none" stroke="#edbe79" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+    <g fill="#c9585c">
+      <circle cx="312" cy="108" r="5"/><circle cx="298" cy="167" r="6"/>
+      <circle cx="349" cy="173" r="5"/><circle cx="274" cy="218" r="5"/>
+      <circle cx="326" cy="224" r="6"/><circle cx="376" cy="224" r="5"/>
+    </g>
+    <g fill="#dbece8">
+      <circle cx="327" cy="145" r="4"/><circle cx="281" cy="190" r="4"/>
+      <circle cx="353" cy="209" r="5"/><circle cx="300" cy="216" r="4"/>
+    </g>
+    <g class="lights-a" opacity=".7">
+      <use href="#light" x="294" y="119"/><use href="#light" x="333" y="132"/>
+      <use href="#light" x="279" y="176"/><use href="#light" x="324" y="188"/>
+      <use href="#light" x="250" y="228"/><use href="#light" x="291" y="242"/>
+      <use href="#light" x="339" y="247"/><use href="#light" x="385" y="240"/>
+    </g>
+    <g class="lights-b" opacity=".7">
+      <use href="#light" x="311" y="127"/><use href="#light" x="345" y="130"/>
+      <use href="#light" x="303" y="185"/><use href="#light" x="351" y="188"/>
+      <use href="#light" x="270" y="236"/><use href="#light" x="315" y="246"/>
+      <use href="#light" x="364" y="244"/>
+    </g>
+    <circle cx="320" cy="56" r="32" fill="url(#glow)" opacity=".55"/>
+    <path d="m320 35 5.5 14 15 1.1-11.4 9.8 3.6 14.6-12.7-8-12.7 8 3.6-14.6-11.4-9.8 15-1.1Z" fill="#ffe2a0"/>
+    <use href="#parcel" color="#437c7c" transform="translate(193 264) scale(.8)"/>
+    <use href="#parcel" color="#b84c56" transform="translate(231 266)"/>
+    <use href="#parcel" color="#df8c4f" transform="translate(287 282) scale(.65)"/>
+    <use href="#parcel" color="#547d9a" transform="translate(346 264) scale(.95)"/>
+    <use href="#parcel" color="#b84c56" transform="translate(399 275) scale(.78)"/>
+  </g>
+</svg>

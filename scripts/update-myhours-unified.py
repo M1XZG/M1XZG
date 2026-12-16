@@ -17,12 +17,14 @@ WIGLE_BADGE_URL = "https://wigle.net/bi/WkoSmTxhhOrSbz9bThNm+g.png"
 WIGLE_CACHE_PLACEHOLDER = "WIGLE_CACHE_VERSION"
 HOURS_HISTORY_FILE = "./data/vrchat-hours.csv"
 
-def format_vrchat_hours_badge(hours):
+DEFAULT_BADGE_COLOUR = "ae4aff"
+
+def format_vrchat_hours_badge(hours, colour=DEFAULT_BADGE_COLOUR):
     formatted = f"{hours:,.1f}"
     label = quote(f"{formatted} hrs", safe="")
     return (
         '<a href="#-my-current-hours"><img src="https://img.shields.io/badge/'
-        f'VRChat-{label}-ae4aff?style=for-the-badge&logo=vrchat&logoColor=white" '
+        f'VRChat-{label}-{colour}?style=for-the-badge&logo=vrchat&logoColor=white" '
         f'alt="{formatted} VRChat hours" /></a>'
     )
 
@@ -234,10 +236,7 @@ def main():
             raise ValueError(
                 f"Missing collected hours for: {', '.join(sorted(missing_accounts))}"
             )
-        all_data["vrchatBadgeHERE"] = format_vrchat_hours_badge(
-            numeric_hours["myhoursHERE"]
-        )
-        
+
         # Backup and create final README
         if debug:
             print("[DEBUG] Backing up README.md to README.md.bak")
@@ -247,6 +246,11 @@ def main():
         if debug:
             print(f"[DEBUG] Copying template to {temp_file}")
         shutil.copy('./templates/README-template.md', temp_file)
+        with open(temp_file, encoding="utf-8") as file:
+            colour = re.search(r"^<!-- vrchat-badge-colour: ([0-9a-fA-F]{6}) -->$", file.read(), re.M)
+        all_data["vrchatBadgeHERE"] = format_vrchat_hours_badge(
+            numeric_hours["myhoursHERE"], colour[1] if colour else DEFAULT_BADGE_COLOUR
+        )
 
         wigle_cache_version = get_wigle_cache_version('./README.md', debug=debug)
         insert_wigle_cache_version(temp_file, wigle_cache_version)

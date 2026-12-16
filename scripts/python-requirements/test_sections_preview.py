@@ -114,7 +114,8 @@ class SectionsPreviewTest(unittest.TestCase):
             target = templates / "README-template.md"
             pending = root / "TMP-README-unified.md"
             target.write_text(content)
-            pending.write_text(content)
+            divider = '<p align="center"><picture><img src="/assets/christmas-lights.svg" alt="" /></picture></p>'
+            pending.write_text(content.replace("\n\n---\n\n", f"\n\n{divider}\n\n"))
             for name in ["test-readme.md", "test-readme.me"]:
                 (templates / name).write_text("Preview stays unchanged")
             urls = [f"https://example.com/world/{i}" for i in range(4)]
@@ -129,7 +130,7 @@ class SectionsPreviewTest(unittest.TestCase):
                 first = target.read_text()
                 preview.build(snapshot, publish=True)
             self.assertEqual(target.read_text(), first)
-            self.assertEqual(pending.read_text(), first)
+            self.assertEqual(pending.read_text(), first.replace("\n\n---\n\n", f"\n\n{divider}\n\n"))
             table = ET.fromstring(first[first.index("<table"):first.index("</table>") + len("</table>")])
             self.assertEqual([[a.get("href") for a in row.findall("td/a")] for row in table.findall("tr")],
                              [urls[:2], urls[2:]])

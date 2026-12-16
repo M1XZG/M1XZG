@@ -30,6 +30,10 @@ class VRChatBadgeTest(unittest.TestCase):
             root = Path(directory)
             (root / "templates").mkdir()
             template = (REPO / "templates/README-template.md").read_text()
+            badge_marker = "<!-- start vrchatBadgeHERE -->"
+            template = "\n".join(line for line in template.split("\n")
+                                 if not line.startswith("<!-- vrchat-badge-colour:"))
+            template = template.replace(badge_marker, f"<!-- vrchat-badge-colour: 216047 -->\n{badge_marker}")
             (root / "templates/README-template.md").write_text(template)
             (root / "README.md").write_text("Previous generated profile\n")
             try:
@@ -41,7 +45,7 @@ class VRChatBadgeTest(unittest.TestCase):
                         with patch.object(sys, "argv", ["updater", "438100", "unused", account]):
                             updater.main()
                 rendered = (root / "TMP-README-unified.md").read_text()
-                badge = updater.format_vrchat_hours_badge(19048.7)
+                badge = updater.format_vrchat_hours_badge(19048.7, "216047")
                 self.assertEqual(rendered.count(badge), 1)
                 self.assertIn("19,048.7 <sup>lifetime hrs</sup>", rendered)
                 self.assertIn("1,497.6 <sup>AFK lifetime hrs</sup>", rendered)
