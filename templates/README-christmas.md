@@ -1,6 +1,8 @@
 # 🎄 Merry Christmas from M1XZG
 
-![My festive avatar in a Santa hat, with a Christmas tree and a log fire behind me.](/assets/github-profile-christmas.png)
+<p align="center">
+  <img src="/assets/christmas-tree.svg" alt="A Christmas tree with twinkling lights, a gold star and wrapped presents in the snow." width="640" height="340" />
+</p>
 
 Put the kettle on and make yourself at home. If you like Raspberry Pis, shell scripts or wandering around VRChat worlds, you're in the right place.
 
