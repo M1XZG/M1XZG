@@ -4,6 +4,7 @@ import sys
 import os
 import re
 import shutil
+import time
 import requests
 from datetime import datetime, timezone
 from urllib.parse import quote
@@ -109,37 +110,53 @@ def load_steam_vars(filename, debug=False):
         print(f"[DEBUG] Loaded steam_vars from {filename}: {steam_vars}")
     return steam_vars.get("STEAM_API_KEY"), steam_vars.get("STEAM_ID")
 
-def get_playtime(steam_id, app_id, api_key, debug=False):
-    """Fetch playtime from Steam API"""
-    url = "http://api.steampowered.com/IPlayerService/GetOwnedGames/v1/"
+STEAM_OWNED_GAMES_URL = "https://api.steampowered.com/IPlayerService/GetOwnedGames/v1/"
+# Steam's GetOwnedGames sometimes answers with an empty {"response": {}} for a
+# few minutes, so retry before treating the library as unavailable.
+STEAM_RETRY_DELAYS = (10, 30, 60)
+
+
+def fetch_owned_games(steam_id, api_key, debug=False):
+    """Return the owned-games list, retrying errors and empty responses."""
     params = {
         "key": api_key,
         "steamid": steam_id,
         "include_played_free_games": True,
         "format": "json"
     }
-    if debug:
-        print(f"[DEBUG] Requesting URL: {url}")
-        print(f"[DEBUG] Params: {params}")
-    response = requests.get(url, params=params)
-    if response.status_code != 200:
-        print("Error: Failed to fetch data from Steam API.")
+    attempts = len(STEAM_RETRY_DELAYS) + 1
+    for attempt in range(1, attempts + 1):
+        problem = None
+        try:
+            response = requests.get(STEAM_OWNED_GAMES_URL, params=params, timeout=30)
+            if response.status_code != 200:
+                problem = f"HTTP {response.status_code}"
+            else:
+                games = response.json().get("response", {}).get("games")
+                if games is not None:
+                    return games
+                problem = "response contained no game list"
+        except (requests.RequestException, ValueError) as error:
+            problem = type(error).__name__
         if debug:
-            print(f"[DEBUG] Response status: {response.status_code}")
-            print(f"[DEBUG] Response text: {response.text}")
-        sys.exit(1)
-    data = response.json()
-    if debug:
-        print(f"[DEBUG] Response JSON: {data}")
-    if "response" in data and "games" in data["response"]:
-        games = data["response"]["games"]
-        for game in games:
-            if game["appid"] == int(app_id):
-                playtime_minutes = game["playtime_forever"]
-                playtime_hours = round(playtime_minutes / 60, 1)
-                if debug:
-                    print(f"[DEBUG] Found appid {app_id}: {playtime_minutes} min, {playtime_hours} hrs")
-                return playtime_hours
+            print(f"[DEBUG] Steam attempt {attempt}/{attempts} failed: {problem}")
+        if attempt < attempts:
+            delay = STEAM_RETRY_DELAYS[attempt - 1]
+            print(f"Steam API attempt {attempt}/{attempts} failed ({problem}); retrying in {delay}s.")
+            time.sleep(delay)
+    print(f"Error: Steam API gave no game list after {attempts} attempts (last problem: {problem}).")
+    sys.exit(1)
+
+
+def get_playtime(steam_id, app_id, api_key, debug=False):
+    """Fetch playtime from Steam API"""
+    for game in fetch_owned_games(steam_id, api_key, debug=debug):
+        if game["appid"] == int(app_id):
+            playtime_minutes = game["playtime_forever"]
+            playtime_hours = round(playtime_minutes / 60, 1)
+            if debug:
+                print(f"[DEBUG] Found appid {app_id}: {playtime_minutes} min, {playtime_hours} hrs")
+            return playtime_hours
     print("Game not found in the user's library.")
     sys.exit(1)
 
