@@ -1,15 +1,11 @@
 {
-  "capturedAt": "2026-12-19T22:07:43.093Z",
+  "capturedAt": "2026-12-20T00:22:54.281Z",
   "source": "GitHub GraphQL contribution calendar and contributionsCollection; public REST repositories.",
   "scope": "Calendar totals follow GitHub profile visibility. Repository and commit-language/hourly aggregates exclude private repositories. No repository names or individual commits are stored.",
   "contributions": {
-    "total": 35335,
-    "reportedTotal": 35335,
+    "total": 34673,
+    "reportedTotal": 35341,
     "weeks": [
-      {
-        "date": "2025-12-14",
-        "count": 668
-      },
       {
         "date": "2025-12-21",
         "count": 534
@@ -216,12 +212,16 @@
       },
       {
         "date": "2026-12-13",
-        "count": 554
+        "count": 560
+      },
+      {
+        "date": "2026-12-20",
+        "count": 0
       }
     ],
     "lifetime": {
-      "total": 55080,
-      "reportedTotal": 55080,
+      "total": 55086,
+      "reportedTotal": 55086,
       "years": [
         {
           "year": 2013,
@@ -290,11 +290,11 @@
         },
         {
           "year": 2026,
-          "count": 33791,
-          "reportedCount": 33791
+          "count": 33797,
+          "reportedCount": 33797
         }
       ],
-      "capturedAt": "2026-12-19T22:08:18.263Z"
+      "capturedAt": "2026-12-20T00:23:26.364Z"
     }
   },
   "repositories": [
@@ -359,7 +359,7 @@
     "languages": [
       {
         "name": "Python",
-        "count": 38822
+        "count": 38827
       },
       {
         "name": "Shell",
@@ -417,16 +417,16 @@
     "maxRepositoriesPerYear": 100
   },
   "productiveTime": {
-    "since": "2026-09-20T22:07:43.093Z",
-    "until": "2026-12-19T22:07:43.093Z",
+    "since": "2026-09-21T00:22:54.281Z",
+    "until": "2026-12-20T00:22:54.281Z",
     "timeZone": "UTC",
     "maxRepositories": 50,
     "maxCommitsPerRepository": 50,
     "hours": [
       0,
       0,
-      4,
-      1,
+      0,
+      0,
       4,
       1,
       4,
@@ -445,8 +445,8 @@
       25,
       7,
       4,
-      5,
-      8
+      9,
+      9
     ]
   }
 }
