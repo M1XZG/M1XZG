@@ -126,16 +126,16 @@ As of <strong>2026-12-16 @ 08:14 UTC</strong> - 1,497.6 <sup>AFK lifetime hrs</s
 
 <table width="100%">
   <tr>
-    <td width="50%"><a href="https://vrchat.com/home/world/wrld_5931e6c9-1b23-4852-9c73-ee0bf273e224"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/cozy-house.svg?v=cad2f32b77b32f6a" width="100%" alt="Wildy&#x27;s Cozy House: 20,424 visits, 431 favorites; last upload 2025-03-23" /></a></td>
-    <td width="50%"><a href="https://vrchat.com/home/world/wrld_9f2d7f50-b918-4bab-9452-4b1c9a15ed69"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/soft-comfy-space.svg?v=cad2f32b77b32f6a" width="100%" alt="Wildy&#x27;s Soft and Comfy Space: 14,538 visits, 239 favorites; last upload 2026-02-01" /></a></td>
+    <td width="50%"><a href="https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/soft-haven.svg?v=33c1e9ef2ca7a864" width="100%" alt="Wildy&#x27;s Hideaway: 7,058 visits, 32 favorites; last upload 2026-12-22" /></a></td>
+    <td width="50%"><a href="https://vrchat.com/home/world/wrld_5931e6c9-1b23-4852-9c73-ee0bf273e224"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/cozy-house.svg?v=33c1e9ef2ca7a864" width="100%" alt="Wildy&#x27;s Cozy House: 20,649 visits, 431 favorites; last upload 2025-03-23" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://vrchat.com/home/world/wrld_2bdb0569-b7d2-4d0c-8214-7adb3224a5fc"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/cozy-loft.svg?v=cad2f32b77b32f6a" width="100%" alt="Wildy&#x27;s Cozy Loft: 7,137 visits, 235 favorites; last upload 2025-02-15" /></a></td>
-    <td width="50%"><a href="https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/soft-haven.svg?v=cad2f32b77b32f6a" width="100%" alt="Wildy&#x27;s Soft Haven: 6,731 visits, 31 favorites; last upload 2026-12-12" /></a></td>
+    <td width="50%"><a href="https://vrchat.com/home/world/wrld_9f2d7f50-b918-4bab-9452-4b1c9a15ed69"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/soft-comfy-space.svg?v=33c1e9ef2ca7a864" width="100%" alt="Wildy&#x27;s Soft and Comfy Space: 14,781 visits, 239 favorites; last upload 2026-02-01" /></a></td>
+    <td width="50%"><a href="https://vrchat.com/home/world/wrld_2bdb0569-b7d2-4d0c-8214-7adb3224a5fc"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/cozy-loft.svg?v=33c1e9ef2ca7a864" width="100%" alt="Wildy&#x27;s Cozy Loft: 7,227 visits, 235 favorites; last upload 2025-02-15" /></a></td>
   </tr>
 </table>
 
-<p align="center"><sub>World data snapshot: 2026-12-16 08:15 UTC. Refreshed by the profile workflow. <a href="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/snapshot.json">Source data</a>.</sub></p>
+<p align="center"><sub>World data snapshot: 2026-12-23 00:23 UTC. Refreshed by the profile workflow. <a href="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/snapshot.json">Source data</a>.</sub></p>
 
 <details>
 <summary>Live badges and links</summary>
@@ -144,6 +144,18 @@ As of <strong>2026-12-16 @ 08:14 UTC</strong> - 1,497.6 <sup>AFK lifetime hrs</s
 
 <table>
   <tr>
+    <td valign="top">
+      <h4 id="-wildys-hideaway">🥽🏠 <a href="https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50">Wildy’s Hideaway</a></h4>
+      <a href="https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50">
+        <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.vrchat.cloud%2Fapi%2F1%2Fworlds%2Fwrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50&query=updated_at&label=Last%20Upload" />
+      </a><br />
+      <a href="https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50">
+        <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.vrchat.cloud%2Fapi%2F1%2Fworlds%2Fwrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50&query=visits&label=Total%20Visits&color=red" />
+      </a><br />
+      <a href="https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50">
+        <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.vrchat.cloud%2Fapi%2F1%2Fworlds%2Fwrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50&query=favorites&label=Total%20%20Favorites&color=gold" />
+      </a>
+    </td>
     <td valign="top">
       <h4 id="-wildys-cozy-house">🥽🏠 <a href="https://vrchat.com/home/world/wrld_5931e6c9-1b23-4852-9c73-ee0bf273e224">Wildy’s Cozy House</a></h4>
       <a href="https://vrchat.com/home/world/wrld_5931e6c9-1b23-4852-9c73-ee0bf273e224">
@@ -156,6 +168,8 @@ As of <strong>2026-12-16 @ 08:14 UTC</strong> - 1,497.6 <sup>AFK lifetime hrs</s
         <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.vrchat.cloud%2Fapi%2F1%2Fworlds%2Fwrld_5931e6c9-1b23-4852-9c73-ee0bf273e224&query=favorites&label=Total%20Favorites&color=gold" />
       </a>
     </td>
+  </tr>
+  <tr>
     <td valign="top">
       <h4 id="-wildys-soft-and-comfy-space">🥽🏠 <a href="https://vrchat.com/home/world/wrld_9f2d7f50-b918-4bab-9452-4b1c9a15ed69">Wildy’s Soft and Comfy Space</a></h4>
       <a href="https://vrchat.com/home/world/wrld_9f2d7f50-b918-4bab-9452-4b1c9a15ed69">
@@ -168,8 +182,6 @@ As of <strong>2026-12-16 @ 08:14 UTC</strong> - 1,497.6 <sup>AFK lifetime hrs</s
         <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.vrchat.cloud%2Fapi%2F1%2Fworlds%2Fwrld_9f2d7f50-b918-4bab-9452-4b1c9a15ed69&query=favorites&label=Total%20Favorites&color=gold" />
       </a>
     </td>
-  </tr>
-  <tr>
     <td valign="top">
       <h4 id="-wildys-cozy-loft">🥽🏠 <a href="https://vrchat.com/home/world/wrld_2bdb0569-b7d2-4d0c-8214-7adb3224a5fc">Wildy’s Cozy Loft</a></h4>
       <a href="https://vrchat.com/home/world/wrld_2bdb0569-b7d2-4d0c-8214-7adb3224a5fc">
@@ -182,18 +194,6 @@ As of <strong>2026-12-16 @ 08:14 UTC</strong> - 1,497.6 <sup>AFK lifetime hrs</s
         <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.vrchat.cloud%2Fapi%2F1%2Fworlds%2Fwrld_2bdb0569-b7d2-4d0c-8214-7adb3224a5fc&query=favorites&label=Total%20%20Favorites&color=gold" />
       </a>
     </td>
-  <td valign="top">
-    <h4 id="-wildys-soft-haven">🥽🏠 <a href="https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50">Wildy’s Soft Haven</a></h4>
-     <a href="https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50">
-       <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.vrchat.cloud%2Fapi%2F1%2Fworlds%2Fwrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50&query=updated_at&label=Last%20Upload" />
-     </a><br />
-     <a href="https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50">
-       <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.vrchat.cloud%2Fapi%2F1%2Fworlds%2Fwrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50&query=visits&label=Total%20Visits&color=red" />
-     </a><br />
-     <a href="https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50">
-       <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.vrchat.cloud%2Fapi%2F1%2Fworlds%2Fwrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50&query=favorites&label=Total%20%20Favorites&color=gold" />
-     </a>
-   </td>
   </tr>
 </table>
 

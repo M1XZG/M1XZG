@@ -13,10 +13,10 @@ import subprocess
 HERE = Path(__file__).resolve().parent
 TEMPLATES = HERE.parent
 WORLDS = [
+    ("soft-haven", "dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50"),
     ("cozy-house", "5931e6c9-1b23-4852-9c73-ee0bf273e224"),
     ("soft-comfy-space", "9f2d7f50-b918-4bab-9452-4b1c9a15ed69"),
     ("cozy-loft", "2bdb0569-b7d2-4d0c-8214-7adb3224a5fc"),
-    ("soft-haven", "dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50"),
 ]
 WORKFLOWS = [
     ("vrchat-hours", "My VRChat Hours Update", "M1XZG", "update-vrchat-hours-unified.yaml"),
