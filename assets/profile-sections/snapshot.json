@@ -1,12 +1,12 @@
 {
-  "capturedAt": "2026-12-26T18:10:49.807025+00:00",
+  "capturedAt": "2026-12-26T20:09:27.557603+00:00",
   "worlds": [
     {
       "slug": "soft-haven",
       "name": "Wildy's Hideaway",
-      "visits": 7555,
+      "visits": 7568,
       "favorites": 31,
-      "updatedAt": "2026-12-26T10:58:02.603Z",
+      "updatedAt": "2026-12-26T19:20:55.734Z",
       "url": "https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50",
       "source": "https://api.vrchat.cloud/api/1/worlds/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50",
       "thumbnailSource": "https://api.vrchat.cloud/api/1/image/file_df59ec66-97dc-4463-8317-a2b121fc46f9/6/256",
