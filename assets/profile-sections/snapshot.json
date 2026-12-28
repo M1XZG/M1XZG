@@ -1,12 +1,12 @@
 {
-  "capturedAt": "2026-12-27T22:09:09.476839+00:00",
+  "capturedAt": "2026-12-28T00:26:03.582439+00:00",
   "worlds": [
     {
       "slug": "soft-haven",
       "name": "Wildy's Hideaway",
-      "visits": 8003,
+      "visits": 8065,
       "favorites": 53,
-      "updatedAt": "2026-12-27T22:07:13.646Z",
+      "updatedAt": "2026-12-27T22:09:31.993Z",
       "url": "https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50",
       "source": "https://api.vrchat.cloud/api/1/worlds/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50",
       "thumbnailSource": "https://api.vrchat.cloud/api/1/image/file_df59ec66-97dc-4463-8317-a2b121fc46f9/6/256",
@@ -15,7 +15,7 @@
     {
       "slug": "cozy-house",
       "name": "Wildy's Cozy House",
-      "visits": 20855,
+      "visits": 20857,
       "favorites": 431,
       "updatedAt": "2025-03-23T01:17:09.478Z",
       "url": "https://vrchat.com/home/world/wrld_5931e6c9-1b23-4852-9c73-ee0bf273e224",
@@ -26,7 +26,7 @@
     {
       "slug": "soft-comfy-space",
       "name": "Wildy's Soft and Comfy Space",
-      "visits": 14976,
+      "visits": 14979,
       "favorites": 240,
       "updatedAt": "2026-02-01T15:44:24.093Z",
       "url": "https://vrchat.com/home/world/wrld_9f2d7f50-b918-4bab-9452-4b1c9a15ed69",
@@ -37,7 +37,7 @@
     {
       "slug": "cozy-loft",
       "name": "Wildy's Cozy Loft",
-      "visits": 7320,
+      "visits": 7334,
       "favorites": 233,
       "updatedAt": "2025-02-15T01:01:15.139Z",
       "url": "https://vrchat.com/home/world/wrld_2bdb0569-b7d2-4d0c-8214-7adb3224a5fc",
