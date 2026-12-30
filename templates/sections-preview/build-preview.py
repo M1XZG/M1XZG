@@ -5,12 +5,15 @@ import base64
 from hashlib import sha256
 from datetime import datetime, timezone
 from html import escape
+from io import BytesIO
 import json
 from pathlib import Path
 import subprocess
 
 
 HERE = Path(__file__).resolve().parent
+PHOTO_WIDTH, PHOTO_HEIGHT = 506, 380  # 4:3, the shape of VRChat world images
+PHOTO_PIXELS = (960, 720)
 TEMPLATES = HERE.parent
 WORLDS = [
     ("reading-snug", "c76db847-7c76-447a-9a3f-38ec544ada77"),
@@ -35,25 +38,29 @@ def download(url):
     ])
 
 
+def card_photo(data):
+    from PIL import Image, ImageOps
+
+    image = ImageOps.fit(Image.open(BytesIO(data)).convert("RGB"), PHOTO_PIXELS, Image.LANCZOS)
+    out = BytesIO()
+    image.save(out, "JPEG", quality=82, optimize=True, progressive=True)
+    return out.getvalue(), "image/jpeg"
+
+
 def collect(output=HERE, *, include_workflows=True):
     output.mkdir(parents=True, exist_ok=True)
     snapshot = {"capturedAt": datetime.now(timezone.utc).isoformat(), "worlds": [], "workflows": []}
     for slug, world_id in WORLDS:
         source = f"https://api.vrchat.cloud/api/1/worlds/wrld_{world_id}"
         world = json.loads(download(source))
-        thumbnail = download(world["thumbnailImageUrl"])
-        if thumbnail.startswith(b"\xff\xd8\xff"):
-            mime = "image/jpeg"
-        elif thumbnail.startswith(b"\x89PNG\r\n\x1a\n"):
-            mime = "image/png"
-        else:
-            raise ValueError(f"Unsupported thumbnail format: {slug}")
+        # thumbnailImageUrl is only 256x192, so use the full image as a compact JPEG.
+        thumbnail, mime = card_photo(download(world["imageUrl"]))
         (output / f"{slug}.thumbnail").write_bytes(thumbnail)
         snapshot["worlds"].append({
             "slug": slug, "name": world["name"], "visits": world["visits"],
             "favorites": world["favorites"], "updatedAt": world["updated_at"],
             "url": f"https://vrchat.com/home/world/wrld_{world_id}",
-            "source": source, "thumbnailSource": world["thumbnailImageUrl"], "thumbnailMime": mime,
+            "source": source, "thumbnailSource": world["imageUrl"], "thumbnailMime": mime,
         })
     for slug, label, repo, workflow in (WORKFLOWS if include_workflows else []):
         endpoint = f"repos/M1XZG/{repo}/actions/workflows/{workflow}/runs?per_page=1"
@@ -85,7 +92,7 @@ def frame(width, height, title, body):
   <linearGradient id="border" x2="1" y2="1"><stop stop-color="#70e7ff"/><stop offset=".45" stop-color="#7861ca"/><stop offset=".75" stop-color="#c08bff"/><stop offset="1" stop-color="#70e7ff"/></linearGradient>
   <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#211c32"/><stop offset="1" stop-color="#171827"/></linearGradient>
   <radialGradient id="glow" cx=".9" cy="0" r=".9"><stop stop-color="#312048"/><stop offset="1" stop-color="#11111d"/></radialGradient>
-  <clipPath id="photo"><rect x="17" y="17" width="{width - 34}" height="158" rx="14"/></clipPath>
+  <clipPath id="photo"><rect x="17" y="17" width="{width - 34}" height="{PHOTO_HEIGHT}" rx="14"/></clipPath>
 </defs>
 <rect x="1.5" y="1.5" width="{width - 3}" height="{height - 3}" rx="25" fill="url(#glow)" stroke="url(#border)" stroke-width="3"/>
 {body}
@@ -95,22 +102,23 @@ def frame(width, height, title, body):
 
 def world_card(world, thumbnail):
     title = world["name"]
+    y = PHOTO_HEIGHT - 158  # text rows sit below the photo
     body = (
-        f'<image x="17" y="17" width="506" height="158" preserveAspectRatio="xMidYMid slice" '
+        f'<image x="17" y="17" width="{PHOTO_WIDTH}" height="{PHOTO_HEIGHT}" preserveAspectRatio="xMidYMid slice" '
         f'clip-path="url(#photo)" xlink:href="data:{world["thumbnailMime"]};base64,{base64.b64encode(thumbnail).decode()}"/>'
-        + text(28, 207, "VRCHAT / UPLOADED WORLD", 11, "#bc91ff", mono=True)
+        + text(28, 207 + y, "VRCHAT / UPLOADED WORLD", 11, "#bc91ff", mono=True)
     )
-    body += text(28, 239, title, 23 if len(title) < 30 else 19, weight=700)
+    body += text(28, 239 + y, title, 23 if len(title) < 30 else 19, weight=700)
     for x, label, value, color in [
         (28, "TOTAL VISITS", f'{world["visits"]:,}', "#6be7ff"),
         (210, "FAVORITES", f'{world["favorites"]:,}', "#bc91ff"),
     ]:
-        body += text(x, 273, label, 11, "#aaa6c1", mono=True)
-        body += text(x, 309, value, 30, color, 700)
-    body += '<path d="M28 326H512" stroke="#39304f"/>'
-    body += text(28, 350, f'LAST UPLOAD / {world["updatedAt"][:10]}', 11, "#aaa6c1", mono=True)
-    body += text(415, 350, "VISIT WORLD", 11, "#6be7ff", mono=True)
-    return frame(540, 374, title, body)
+        body += text(x, 273 + y, label, 11, "#aaa6c1", mono=True)
+        body += text(x, 309 + y, value, 30, color, 700)
+    body += f'<path d="M28 {326 + y}H512" stroke="#39304f"/>'
+    body += text(28, 350 + y, f'LAST UPLOAD / {world["updatedAt"][:10]}', 11, "#aaa6c1", mono=True)
+    body += text(415, 350 + y, "VISIT WORLD", 11, "#6be7ff", mono=True)
+    return frame(540, 374 + y, title, body)
 
 
 def workflow_state(workflow):

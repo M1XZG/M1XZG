@@ -123,19 +123,19 @@ Thanks for stopping by! You can find me on various [social media platforms](http
 
 <table width="100%">
   <tr>
-    <td width="50%"><a href="https://vrchat.com/home/world/wrld_c76db847-7c76-447a-9a3f-38ec544ada77"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/reading-snug.svg?v=f00f3ec9fb9b56e4" width="100%" alt="The Reading Snug: 49 visits, 0 favorites; last upload 2026-12-30" /></a></td>
-    <td width="50%"><a href="https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/soft-haven.svg?v=f00f3ec9fb9b56e4" width="100%" alt="Wildy&#x27;s Hideaway: 8,394 visits, 54 favorites; last upload 2026-12-27" /></a></td>
+    <td width="50%"><a href="https://vrchat.com/home/world/wrld_c76db847-7c76-447a-9a3f-38ec544ada77"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/reading-snug.svg?v=bd34657a7a030d30" width="100%" alt="The Reading Snug: 49 visits, 0 favorites; last upload 2026-12-30" /></a></td>
+    <td width="50%"><a href="https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/soft-haven.svg?v=bd34657a7a030d30" width="100%" alt="Wildy&#x27;s Hideaway: 8,394 visits, 54 favorites; last upload 2026-12-27" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://vrchat.com/home/world/wrld_5931e6c9-1b23-4852-9c73-ee0bf273e224"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/cozy-house.svg?v=f00f3ec9fb9b56e4" width="100%" alt="Wildy&#x27;s Cozy House: 20,936 visits, 431 favorites; last upload 2025-03-23" /></a></td>
-    <td width="50%"><a href="https://vrchat.com/home/world/wrld_9f2d7f50-b918-4bab-9452-4b1c9a15ed69"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/soft-comfy-space.svg?v=f00f3ec9fb9b56e4" width="100%" alt="Wildy&#x27;s Soft and Comfy Space: 15,080 visits, 240 favorites; last upload 2026-02-01" /></a></td>
+    <td width="50%"><a href="https://vrchat.com/home/world/wrld_5931e6c9-1b23-4852-9c73-ee0bf273e224"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/cozy-house.svg?v=bd34657a7a030d30" width="100%" alt="Wildy&#x27;s Cozy House: 20,936 visits, 431 favorites; last upload 2025-03-23" /></a></td>
+    <td width="50%"><a href="https://vrchat.com/home/world/wrld_9f2d7f50-b918-4bab-9452-4b1c9a15ed69"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/soft-comfy-space.svg?v=bd34657a7a030d30" width="100%" alt="Wildy&#x27;s Soft and Comfy Space: 15,080 visits, 240 favorites; last upload 2026-02-01" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://vrchat.com/home/world/wrld_2bdb0569-b7d2-4d0c-8214-7adb3224a5fc"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/cozy-loft.svg?v=f00f3ec9fb9b56e4" width="100%" alt="Wildy&#x27;s Cozy Loft: 7,408 visits, 233 favorites; last upload 2025-02-15" /></a></td>
+    <td width="50%"><a href="https://vrchat.com/home/world/wrld_2bdb0569-b7d2-4d0c-8214-7adb3224a5fc"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/cozy-loft.svg?v=bd34657a7a030d30" width="100%" alt="Wildy&#x27;s Cozy Loft: 7,408 visits, 233 favorites; last upload 2025-02-15" /></a></td>
   </tr>
 </table>
 
-<p align="center"><sub>World data snapshot: 2026-12-30 21:26 UTC. Refreshed by the profile workflow. <a href="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/snapshot.json">Source data</a>.</sub></p>
+<p align="center"><sub>World data snapshot: 2026-12-30 21:28 UTC. Refreshed by the profile workflow. <a href="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/snapshot.json">Source data</a>.</sub></p>
 
 <details>
 <summary>Live badges and links</summary>
