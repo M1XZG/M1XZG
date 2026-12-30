@@ -40,6 +40,19 @@ class SectionsPreviewTest(unittest.TestCase):
         self.assertIn("2026-11-15", text)
         self.assertIsNone(root.find(".//Home"))
 
+    def test_card_shows_the_whole_4_3_world_image(self):
+        card = preview.world_card({
+            "name": "World", "visits": 1, "favorites": 1,
+            "updatedAt": "2026-11-15T12:00:00Z", "thumbnailMime": "image/jpeg",
+        }, b"thumbnail")
+        ns = {"svg": "http://www.w3.org/2000/svg"}
+        root = ET.fromstring(card)
+        image = root.find(".//svg:image", ns)
+        clip = root.find(".//svg:clipPath/svg:rect", ns)
+        self.assertAlmostEqual(float(image.get("height")) / float(image.get("width")), 0.75, places=2)
+        self.assertEqual(clip.get("height"), image.get("height"))
+        self.assertGreater(float(root.get("height")), float(image.get("height")) + 17)
+
     def test_rebuild_keeps_live_details_once(self):
         original = '<a href="https://example.com">Live badge</a>'
         once = preview.section(original, "<p>cards</p>", "2026-11-15T18:00:00Z", "World")
