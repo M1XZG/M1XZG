@@ -13,6 +13,7 @@ import subprocess
 HERE = Path(__file__).resolve().parent
 TEMPLATES = HERE.parent
 WORLDS = [
+    ("reading-snug", "c76db847-7c76-447a-9a3f-38ec544ada77"),
     ("soft-haven", "dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50"),
     ("cozy-house", "5931e6c9-1b23-4852-9c73-ee0bf273e224"),
     ("soft-comfy-space", "9f2d7f50-b918-4bab-9452-4b1c9a15ed69"),
