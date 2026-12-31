@@ -1,11 +1,11 @@
 {
-  "capturedAt": "2026-12-31T14:10:26.647514+00:00",
+  "capturedAt": "2026-12-31T16:10:59.994973+00:00",
   "worlds": [
     {
       "slug": "reading-snug",
       "name": "The Reading Snug",
-      "visits": 494,
-      "favorites": 67,
+      "visits": 523,
+      "favorites": 70,
       "updatedAt": "2026-12-30T20:56:00.630Z",
       "url": "https://vrchat.com/home/world/wrld_c76db847-7c76-447a-9a3f-38ec544ada77",
       "source": "https://api.vrchat.cloud/api/1/worlds/wrld_c76db847-7c76-447a-9a3f-38ec544ada77",
@@ -15,7 +15,7 @@
     {
       "slug": "soft-haven",
       "name": "Wildy's Hideaway",
-      "visits": 8437,
+      "visits": 8438,
       "favorites": 54,
       "updatedAt": "2026-12-27T22:09:31.993Z",
       "url": "https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50",
@@ -26,7 +26,7 @@
     {
       "slug": "cozy-house",
       "name": "Wildy's Cozy House",
-      "visits": 20947,
+      "visits": 20948,
       "favorites": 431,
       "updatedAt": "2025-03-23T01:17:09.478Z",
       "url": "https://vrchat.com/home/world/wrld_5931e6c9-1b23-4852-9c73-ee0bf273e224",
@@ -48,7 +48,7 @@
     {
       "slug": "cozy-loft",
       "name": "Wildy's Cozy Loft",
-      "visits": 7415,
+      "visits": 7416,
       "favorites": 233,
       "updatedAt": "2025-02-15T01:01:15.139Z",
       "url": "https://vrchat.com/home/world/wrld_2bdb0569-b7d2-4d0c-8214-7adb3224a5fc",
