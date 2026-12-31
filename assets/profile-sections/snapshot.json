@@ -1,11 +1,11 @@
 {
-  "capturedAt": "2026-12-31T12:13:57.813887+00:00",
+  "capturedAt": "2026-12-31T14:10:26.647514+00:00",
   "worlds": [
     {
       "slug": "reading-snug",
       "name": "The Reading Snug",
-      "visits": 463,
-      "favorites": 62,
+      "visits": 494,
+      "favorites": 67,
       "updatedAt": "2026-12-30T20:56:00.630Z",
       "url": "https://vrchat.com/home/world/wrld_c76db847-7c76-447a-9a3f-38ec544ada77",
       "source": "https://api.vrchat.cloud/api/1/worlds/wrld_c76db847-7c76-447a-9a3f-38ec544ada77",
@@ -37,7 +37,7 @@
     {
       "slug": "soft-comfy-space",
       "name": "Wildy's Soft and Comfy Space",
-      "visits": 15100,
+      "visits": 15101,
       "favorites": 240,
       "updatedAt": "2026-02-01T15:44:24.093Z",
       "url": "https://vrchat.com/home/world/wrld_9f2d7f50-b918-4bab-9452-4b1c9a15ed69",
