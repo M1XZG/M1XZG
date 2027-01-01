@@ -123,19 +123,19 @@ Thanks for stopping by! You can find me on various [social media platforms](http
 
 <table width="100%">
   <tr>
-    <td width="50%"><a href="https://vrchat.com/home/world/wrld_c76db847-7c76-447a-9a3f-38ec544ada77"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/reading-snug.svg?v=4efa60ec61cea0af" width="100%" alt="The Reading Snug: 758 visits, 101 favorites; last upload 2026-12-30" /></a></td>
-    <td width="50%"><a href="https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/soft-haven.svg?v=4efa60ec61cea0af" width="100%" alt="Wildy&#x27;s Hideaway: 8,611 visits, 54 favorites; last upload 2026-12-27" /></a></td>
+    <td width="50%"><a href="https://vrchat.com/home/world/wrld_c76db847-7c76-447a-9a3f-38ec544ada77"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/reading-snug.svg?v=b270b3f5e6df7660" width="100%" alt="The Reading Snug: 791 visits, 102 favorites; last upload 2026-12-30" /></a></td>
+    <td width="50%"><a href="https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/soft-haven.svg?v=b270b3f5e6df7660" width="100%" alt="Wildy&#x27;s Hideaway: 8,621 visits, 54 favorites; last upload 2026-12-27" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://vrchat.com/home/world/wrld_5931e6c9-1b23-4852-9c73-ee0bf273e224"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/cozy-house.svg?v=4efa60ec61cea0af" width="100%" alt="Wildy&#x27;s Cozy House: 20,977 visits, 431 favorites; last upload 2025-03-23" /></a></td>
-    <td width="50%"><a href="https://vrchat.com/home/world/wrld_9f2d7f50-b918-4bab-9452-4b1c9a15ed69"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/soft-comfy-space.svg?v=4efa60ec61cea0af" width="100%" alt="Wildy&#x27;s Soft and Comfy Space: 15,116 visits, 240 favorites; last upload 2026-02-01" /></a></td>
+    <td width="50%"><a href="https://vrchat.com/home/world/wrld_5931e6c9-1b23-4852-9c73-ee0bf273e224"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/cozy-house.svg?v=b270b3f5e6df7660" width="100%" alt="Wildy&#x27;s Cozy House: 20,985 visits, 431 favorites; last upload 2025-03-23" /></a></td>
+    <td width="50%"><a href="https://vrchat.com/home/world/wrld_9f2d7f50-b918-4bab-9452-4b1c9a15ed69"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/soft-comfy-space.svg?v=b270b3f5e6df7660" width="100%" alt="Wildy&#x27;s Soft and Comfy Space: 15,128 visits, 240 favorites; last upload 2026-02-01" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://vrchat.com/home/world/wrld_2bdb0569-b7d2-4d0c-8214-7adb3224a5fc"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/cozy-loft.svg?v=4efa60ec61cea0af" width="100%" alt="Wildy&#x27;s Cozy Loft: 7,425 visits, 233 favorites; last upload 2025-02-15" /></a></td>
+    <td width="50%"><a href="https://vrchat.com/home/world/wrld_2bdb0569-b7d2-4d0c-8214-7adb3224a5fc"><img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/cozy-loft.svg?v=b270b3f5e6df7660" width="100%" alt="Wildy&#x27;s Cozy Loft: 7,425 visits, 233 favorites; last upload 2025-02-15" /></a></td>
   </tr>
 </table>
 
-<p align="center"><sub>World data snapshot: 2027-01-01 10:10 UTC. Refreshed by the profile workflow. <a href="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/snapshot.json">Source data</a>.</sub></p>
+<p align="center"><sub>World data snapshot: 2027-01-01 12:14 UTC. Refreshed by the profile workflow. <a href="https://raw.githubusercontent.com/M1XZG/M1XZG/main/assets/profile-sections/snapshot.json">Source data</a>.</sub></p>
 
 <details>
 <summary>Live badges and links</summary>
@@ -257,15 +257,15 @@ Thanks for stopping by! You can find me on various [social media platforms](http
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/M1XZG/M1XZG/main/templates/remotion-preview/overview.png?v=3187fcea707dd706" />
-    <img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/templates/remotion-preview/overview.gif?v=3187fcea707dd706" width="100%" alt="GitHub snapshot: 56,347 lifetime contributions, 35,420 contributions in the last year, 41.3k commits, 14.3k pull requests, 56 stars, 791 issues and 73 repositories contributed to. VRChat: 20,674.9 hours, 100.00% of 20,000." />
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/M1XZG/M1XZG/main/templates/remotion-preview/overview.png?v=3db2ce56dc51b542" />
+    <img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/templates/remotion-preview/overview.gif?v=3db2ce56dc51b542" width="100%" alt="GitHub snapshot: 56,359 lifetime contributions, 35,432 contributions in the last year, 41.3k commits, 14.3k pull requests, 56 stars, 791 issues and 73 repositories contributed to. VRChat: 20,676.9 hours, 100.00% of 20,000." />
   </picture>
 </p>
 
-<p align="center"><sub>One short animation, then a still frame. <a href="https://raw.githubusercontent.com/M1XZG/M1XZG/main/templates/remotion-preview/overview.png?v=3187fcea707dd706">View the still image</a>.</sub></p>
+<p align="center"><sub>One short animation, then a still frame. <a href="https://raw.githubusercontent.com/M1XZG/M1XZG/main/templates/remotion-preview/overview.png?v=3db2ce56dc51b542">View the still image</a>.</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/templates/remotion-preview/charts.png?v=3187fcea707dd706" width="100%" alt="Matching contribution history, repository-language bars, commit-language bars and sampled UTC commit activity. Figures and scope are available in the notes below." />
+  <img src="https://raw.githubusercontent.com/M1XZG/M1XZG/main/templates/remotion-preview/charts.png?v=3db2ce56dc51b542" width="100%" alt="Matching contribution history, repository-language bars, commit-language bars and sampled UTC commit activity. Figures and scope are available in the notes below." />
 </p>
 
 <details>
@@ -273,9 +273,9 @@ Thanks for stopping by! You can find me on various [social media platforms](http
 
 The hourly [profile workflow](https://github.com/M1XZG/M1XZG/actions/workflows/update-vrchat-hours-unified.yaml) refreshes these images alongside the VRChat hours. The detailed charts use [structured GitHub data](https://raw.githubusercontent.com/M1XZG/M1XZG/main/templates/remotion-preview/chart-data.json), not estimates from the old chart images. Both contribution totals use calendar data; the other GitHub headline totals still come from the existing Aura cards and keep their original rounding.
 
-Contributions / Year means the trailing year, not the current calendar year. That card and the contribution chart use the sum of the calendar's dated entries (35,420). GitHub returned 35,420 separately as its calendar summary; both values are preserved in the data file rather than forcing them to agree.
+Contributions / Year means the trailing year, not the current calendar year. That card and the contribution chart use the sum of the calendar's dated entries (35,432). GitHub returned 35,432 separately as its calendar summary; both values are preserved in the data file rather than forcing them to agree.
 
-Contributions / Lifetime sums dated entries across every GitHub contribution year, 2013-2027, without counting adjacent-year calendar padding twice. The lifetime snapshot was captured at 2027-01-01T10:09:39.000Z. Its 56,347 dated contributions and GitHub's separate 56,347 summary total are both retained in the data file.
+Contributions / Lifetime sums dated entries across every GitHub contribution year, 2013-2027, without counting adjacent-year calendar padding twice. The lifetime snapshot was captured at 2027-01-01T12:13:22.437Z. Its 56,359 dated contributions and GitHub's separate 56,359 summary total are both retained in the data file.
 
 Repository-language bars count owned public repositories, excluding forks and missing primary languages. Commit-language bars count public contributions across 2013-2027, grouped by the repository's primary language, with a GitHub limit of 100 repositories per year. They do not measure lines of code. The top five languages plus Other retain the full percentage denominator.
 
@@ -283,14 +283,14 @@ Hourly activity is a sample from the last 90 days: up to 50 authored commits on 
 
 | Metric | Snapshot |
 | --- | ---: |
-| Contributions over lifetime | 56,347 |
-| Contributions in the last year | 35,420 |
+| Contributions over lifetime | 56,359 |
+| Contributions in the last year | 35,432 |
 | Total commits | 41.3k |
 | Total pull requests | 14.3k |
 | Total stars | 56 |
 | Total issues | 791 |
 | Repositories contributed to | 73 |
-| VRChat lifetime hours | 20,674.9 |
+| VRChat lifetime hours | 20,676.9 |
 | Hours to 20,000 | 0.0 |
 
 **Repositories by primary language**
@@ -312,7 +312,7 @@ Hourly activity is a sample from the last 90 days: up to 50 authored commits on 
 
 | Language | Count | Share |
 | --- | ---: | ---: |
-| Python | 39,620 | 98.2% |
+| Python | 39,625 | 98.2% |
 | Shell | 244 | 0.6% |
 | Markdown | 187 | 0.5% |
 | JavaScript | 82 | 0.2% |
@@ -341,12 +341,12 @@ Hourly activity is a sample from the last 90 days: up to 50 authored commits on 
 | 07:00 | 1 |
 | 08:00 | 4 |
 | 09:00 | 6 |
-| 10:00 | 17 |
-| 11:00 | 12 |
+| 10:00 | 21 |
+| 11:00 | 13 |
 | 12:00 | 9 |
 | 13:00 | 12 |
-| 14:00 | 25 |
-| 15:00 | 16 |
+| 14:00 | 21 |
+| 15:00 | 15 |
 | 16:00 | 11 |
 | 17:00 | 11 |
 | 18:00 | 25 |
@@ -356,7 +356,7 @@ Hourly activity is a sample from the last 90 days: up to 50 authored commits on 
 | 22:00 | 9 |
 | 23:00 | 3 |
 
-VRChat was reported at 2027-01-01 @ 10:09 UTC. Steam API readings can trail the client by one or two hours.
+VRChat was reported at 2027-01-01 @ 12:12 UTC. Steam API readings can trail the client by one or two hours.
 
 The [Remotion source](https://raw.githubusercontent.com/M1XZG/M1XZG/main/templates/remotion-preview/src/Root.jsx) and [input snapshot](https://raw.githubusercontent.com/M1XZG/M1XZG/main/templates/remotion-preview/snapshot.json) are kept alongside the rendered images. Run the profile workflow manually to refresh the published dashboard.
 
