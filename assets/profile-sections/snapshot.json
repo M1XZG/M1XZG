@@ -1,11 +1,11 @@
 {
-  "capturedAt": "2027-01-02T08:12:08.837080+00:00",
+  "capturedAt": "2027-01-02T10:08:58.767155+00:00",
   "worlds": [
     {
       "slug": "reading-snug",
       "name": "The Reading Snug",
-      "visits": 949,
-      "favorites": 110,
+      "visits": 971,
+      "favorites": 113,
       "updatedAt": "2026-12-30T20:56:00.630Z",
       "url": "https://vrchat.com/home/world/wrld_c76db847-7c76-447a-9a3f-38ec544ada77",
       "source": "https://api.vrchat.cloud/api/1/worlds/wrld_c76db847-7c76-447a-9a3f-38ec544ada77",
@@ -15,7 +15,7 @@
     {
       "slug": "soft-haven",
       "name": "Wildy's Hideaway",
-      "visits": 8917,
+      "visits": 8943,
       "favorites": 54,
       "updatedAt": "2027-01-01T18:46:54.162Z",
       "url": "https://vrchat.com/home/world/wrld_dde3e2a3-cde3-4d4e-8a51-99d49f3d6f50",
